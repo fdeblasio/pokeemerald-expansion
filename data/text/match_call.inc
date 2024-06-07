@@ -2926,14 +2926,14 @@ MatchCall_Text_MrStone8::
 	.string "[Grou]… Yes? …[don]?\p"
 	.string "You're breaking up…\n"
 	.string "…can't hear…\p"
-	.string "BZZZZ…$"
+	.string "Bzzzz…$"
 
 MatchCall_Text_MrStone9::
 	.string "…Huh? …What's that?\p"
 	.string "Seaflo… Yes? …Caver…?\p"
 	.string "You're breaking up…\n"
 	.string "…can't hear…\p"
-	.string "BZZZZ…$"
+	.string "Bzzzz…$"
 
 MatchCall_Text_MrStone10::
 	.string "[Mr. Stone]: {PLAYER}{KUN}! It's me!\p"

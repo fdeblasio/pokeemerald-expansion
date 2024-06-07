@@ -806,7 +806,7 @@ struct
     [MENU_READ]            = {COMPOUND_STRING("[Read]"),            CursorCb_Read},
     [MENU_CANCEL2]         = {gText_Cancel2,                        CursorCb_Cancel2},
     [MENU_SHIFT]           = {COMPOUND_STRING("[Shift]"),           CursorCb_SendMon},
-    [MENU_SEND_OUT]        = {COMPOUND_STRING("[Send Out]"),        CursorCb_SendMon},
+    [MENU_SEND_OUT]        = {COMPOUND_STRING("[Send out]"),        CursorCb_SendMon},
     [MENU_ENTER]           = {COMPOUND_STRING("[Enter]"),           CursorCb_Enter},
     [MENU_NO_ENTRY]        = {COMPOUND_STRING("[No Entry]"),        CursorCb_NoEntry},
     [MENU_STORE]           = {COMPOUND_STRING("[Store]"),           CursorCb_Store},

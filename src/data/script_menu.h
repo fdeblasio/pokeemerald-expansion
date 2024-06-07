@@ -68,11 +68,11 @@ static const struct MenuAction MultichoiceList_Bike[] =
 
 static const struct MenuAction MultichoiceList_StatusInfo[] =
 {
-    {COMPOUND_STRING("PSN")},
-    {COMPOUND_STRING("PAR")},
-    {COMPOUND_STRING("SLP")},
-    {COMPOUND_STRING("BRN")},
-    {COMPOUND_STRING("FRZ")},
+    {COMPOUND_STRING("Psn")},
+    {COMPOUND_STRING("Par")},
+    {COMPOUND_STRING("Slp")},
+    {COMPOUND_STRING("Brn")},
+    {COMPOUND_STRING("Frz")},
     {gText_Exit},
 };
 

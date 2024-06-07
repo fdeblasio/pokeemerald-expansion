@@ -302,7 +302,7 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_HIKER] = { _("[Hiker]"), 10, B_TRAINER_CLASS_POKE_BALLS >= GEN_8 ? BALL_ULTRA : BALL_POKE },
     [TRAINER_CLASS_TEAM_AQUA] = { _("[Team Aqua]") },
     [TRAINER_CLASS_PKMN_BREEDER] = { _("{PKMN} [Breeder]"), 10, B_TRAINER_CLASS_POKE_BALLS >= GEN_8 ? BALL_HEAL : BALL_FRIEND },
-    [TRAINER_CLASS_COOLTRAINER] = { _("[Cooltrainer]"), 12, BALL_ULTRA },
+    [TRAINER_CLASS_COOLTRAINER] = { _("[CoolTrainer]"), 12, BALL_ULTRA },
     [TRAINER_CLASS_BIRD_KEEPER] = { _("[Bird Keeper]"), 8 },
     [TRAINER_CLASS_COLLECTOR] = { _("[Collector]"), 15, BALL_PREMIER },
     [TRAINER_CLASS_SWIMMER_M] = { _("[Swimmer♂]"), 2, BALL_DIVE },
@@ -333,7 +333,7 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_SCHOOL_KID] = { _("[School Kid]") },
     [TRAINER_CLASS_SR_AND_JR] = { _("[Sr. and Jr.]"), 4 },
     [TRAINER_CLASS_WINSTRATE] = { _("[Winstrate]"), 10 },
-    [TRAINER_CLASS_POKEFAN] = { _("[Pokéfan]"), 20 },
+    [TRAINER_CLASS_POKEFAN] = { _("[Poké Fan]"), 20 },
     [TRAINER_CLASS_YOUNGSTER] = { _("[Youngster]"), 4 },
     [TRAINER_CLASS_CHAMPION] = { _("[Champion]"), 50, BALL_ULTRA },
     [TRAINER_CLASS_FISHERMAN] = { _("[Fisherman]"), 10, B_TRAINER_CLASS_POKE_BALLS >= GEN_8 ? BALL_DIVE : BALL_LURE },
@@ -345,7 +345,7 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_SWIMMER_F] = { _("[Swimmer♀]"), 2, BALL_DIVE },
     [TRAINER_CLASS_TWINS] = { _("[Twins]"), 3 },
     [TRAINER_CLASS_SAILOR] = { _("[Sailor]"), 8 },
-    [TRAINER_CLASS_COOLTRAINER_2] = { _("[Cooltrainer]"), 5, BALL_ULTRA },
+    [TRAINER_CLASS_COOLTRAINER_2] = { _("[CoolTrainer]"), 5, BALL_ULTRA },
     [TRAINER_CLASS_MAGMA_ADMIN] = { _("[Magma Admin]"), 10 },
     [TRAINER_CLASS_RIVAL] = { _("{PKMN} [Trainer]"), 15 },
     [TRAINER_CLASS_BUG_CATCHER] = { _("[Bug Catcher]"), 4 },
@@ -370,7 +370,7 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_SAILOR_FRLG] =          { _("[Sailor]"), 8 },
     [TRAINER_CLASS_CAMPER_FRLG] =          { _("[Camper]"), 5 },
     [TRAINER_CLASS_PICNICKER_FRLG] =       { _("[Picnicker]"), 5 },
-    [TRAINER_CLASS_POKEMANIAC_FRLG] =      { _("[Pokémaniac]"), 12 },
+    [TRAINER_CLASS_POKEMANIAC_FRLG] =      { _("[PokéManiac]"), 12 },
     [TRAINER_CLASS_SUPER_NERD_FRLG] =      { _("[Super Nerd]"), 6 },
     [TRAINER_CLASS_HIKER_FRLG] =           { _("[Hiker]"), 9 },
     [TRAINER_CLASS_BIKER_FRLG] =           { _("[Biker]"), 5 },
@@ -393,7 +393,7 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_BOSS_FRLG] =            { _("[Boss]"), 25 },
     [TRAINER_CLASS_LEADER_FRLG] =          { _("[Leader]"), 25 },
     [TRAINER_CLASS_TEAM_ROCKET_FRLG] =     { _("[Team Rocker]"), 8 },
-    [TRAINER_CLASS_COOLTRAINER_FRLG] =     { _("[Cooltrainer]"), 9, BALL_ULTRA },
+    [TRAINER_CLASS_COOLTRAINER_FRLG] =     { _("[CoolTrainer]"), 9, BALL_ULTRA },
     [TRAINER_CLASS_ELITE_FOUR_FRLG] =      { _("[Elite Four]"), 25, BALL_ULTRA },
     [TRAINER_CLASS_GENTLEMAN_FRLG] =       { _("[Gentleman]"), 18, BALL_LUXURY },
     [TRAINER_CLASS_RIVAL_LATE_FRLG] =      { _("[Rival]"), 9 },
@@ -2209,7 +2209,7 @@ static void AskRecordBattle(void)
     case STATE_ASK_RECORD:
         if (!gPaletteFade.active)
         {
-            // "Would you like to record your battle on your FRONTIER PASS?"
+            // "Would you like to record your battle on your Frontier Pass?"
             BattlePutTextOnWindow(gText_RecordBattleToPass, B_WIN_MSG);
             gBattleCommunication[MULTIUSE_STATE]++;
         }

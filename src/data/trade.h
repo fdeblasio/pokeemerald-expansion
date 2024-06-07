@@ -42,7 +42,7 @@ static const u8 sText_FourQuestionMarks[] = _("????");
 static const u8 sText_UnusedEmpty[] = _("");
 static const u8 sText_IsThisTradeOkay[] = _("Is this trade okay?");
 static const u8 sText_Cancel[] = _("CANCEL");
-static const u8 sText_ChooseAPkmn[] = _("Choose a POKéMON.");
+static const u8 sText_ChooseAPkmn[] = _("Choose a Pokémon.");
 static const u8 sText_Summary[] = _("SUMMARY");
 static const u8 sText_Trade[] = _("TRADE");
 static const u8 sText_CancelTrade[] = _("Cancel trade?");
@@ -51,9 +51,9 @@ static const u8 sText_Summary2[] = _("SUMMARY");
 static const u8 sText_Trade2[] = _("TRADE");
 static const u8 sText_CommunicationStandby[] = _("{BACKGROUND WHITE}{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE}Communication standby…\nPlease wait.");
 static const u8 sText_TheTradeHasBeenCanceled[] = _("{BACKGROUND WHITE}{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE}The trade has\nbeen canceled.");
-static const u8 sText_OnlyPkmnForBattle[] = _("That's your only\nPOKéMON for battle.");
+static const u8 sText_OnlyPkmnForBattle[] = _("That's your only\nPokémon for battle.");
 static const u8 sText_WaitingForYourFriend[] = _("{BACKGROUND WHITE}{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE}Waiting for your friend\nto finish…");
-static const u8 sText_YourFriendWantsToTrade[] = _("Your friend wants\nto trade POKéMON.");
+static const u8 sText_YourFriendWantsToTrade[] = _("Your friend wants\nto trade Pokémon.");
 
 static const struct OamData sOamData_MenuText =
 {
@@ -970,7 +970,7 @@ static const struct InGameTrade sIngameTrades[] =
 {
     [INGAME_TRADE_SEEDOT] =
     {
-        .nickname = _("DOTS"),
+        .nickname = _("Dots"),
         .species = SPECIES_SEEDOT,
         .ivs = {5, 4, 5, 4, 4, 4},
         .abilityNum = 1,
@@ -979,14 +979,14 @@ static const struct InGameTrade sIngameTrades[] =
         .personality = 0x84,
         .heldItem = ITEM_CHESTO_BERRY,
         .mailNum = -1,
-        .otName = _("KOBE"),
+        .otName = _("Kobe"),
         .otGender = TRAINER_GENDER_MALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_RALTS
     },
     [INGAME_TRADE_PLUSLE] =
     {
-        .nickname = _("PLUSES"),
+        .nickname = _("Pluses"),
         .species = SPECIES_PLUSLE,
         .ivs = {4, 4, 4, 5, 5, 4},
         .abilityNum = 0,
@@ -995,14 +995,14 @@ static const struct InGameTrade sIngameTrades[] =
         .personality = 0x6F,
         .heldItem = ITEM_WOOD_MAIL,
         .mailNum = 0,
-        .otName = _("ROMAN"),
+        .otName = _("Roman"),
         .otGender = TRAINER_GENDER_MALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_VOLBEAT
     },
     [INGAME_TRADE_HORSEA] =
     {
-        .nickname = _("SEASOR"),
+        .nickname = _("Seasor"),
         .species = SPECIES_HORSEA,
         .ivs = {5, 4, 4, 4, 5, 4},
         .abilityNum = 0,
@@ -1011,14 +1011,14 @@ static const struct InGameTrade sIngameTrades[] =
         .personality = 0x7F,
         .heldItem = ITEM_WAVE_MAIL,
         .mailNum = 1,
-        .otName = _("SKYLAR"),
+        .otName = _("Skylar"),
         .otGender = TRAINER_GENDER_MALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_BAGON
     },
     [INGAME_TRADE_MEOWTH] =
     {
-        .nickname = _("MEOWOW"),
+        .nickname = _("Meowow"),
         .species = SPECIES_MEOWTH,
         .ivs = {4, 5, 4, 5, 4, 4},
         .abilityNum = 0,
@@ -1027,12 +1027,12 @@ static const struct InGameTrade sIngameTrades[] =
         .personality = 0x8B,
         .heldItem = ITEM_RETRO_MAIL,
         .mailNum = 2,
-        .otName = _("ISIS"),
+        .otName = _("Isis"),
         .otGender = TRAINER_GENDER_FEMALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_SKITTY
     },
-    [INGAME_TRADE_MR_MIME] = 
+    [INGAME_TRADE_MR_MIME] =
     {
         .nickname = _("MIMIEN"),
         .species = SPECIES_MR_MIME,
@@ -1048,7 +1048,7 @@ static const struct InGameTrade sIngameTrades[] =
         .sheen = 10,
         .requestedSpecies = SPECIES_ABRA
     },
-    [INGAME_TRADE_JYNX] = 
+    [INGAME_TRADE_JYNX] =
     {
         .nickname = _("ZYNX"),
         .species = SPECIES_JYNX,
@@ -1064,7 +1064,7 @@ static const struct InGameTrade sIngameTrades[] =
         .sheen = 10,
         .requestedSpecies = SPECIES_POLIWHIRL
     },
-    [INGAME_TRADE_NIDORAN] = 
+    [INGAME_TRADE_NIDORAN] =
     {
 #if defined(FIRERED)
         .nickname = _("MS. NIDO"),
@@ -1096,7 +1096,7 @@ static const struct InGameTrade sIngameTrades[] =
         .requestedSpecies = SPECIES_NIDORAN_F
 #endif
     },
-    [INGAME_TRADE_FARFETCHD] = 
+    [INGAME_TRADE_FARFETCHD] =
     {
         .nickname = _("CH'DING"),
         .species = SPECIES_FARFETCHD,
@@ -1112,7 +1112,7 @@ static const struct InGameTrade sIngameTrades[] =
         .sheen = 10,
         .requestedSpecies = SPECIES_SPEAROW
     },
-    [INGAME_TRADE_NIDORINOA] = 
+    [INGAME_TRADE_NIDORINOA] =
     {
 #if defined(FIRERED)
         .nickname = _("NINA"),
@@ -1144,7 +1144,7 @@ static const struct InGameTrade sIngameTrades[] =
         .requestedSpecies = SPECIES_NIDORINA
 #endif
     },
-    [INGAME_TRADE_LICKITUNG] = 
+    [INGAME_TRADE_LICKITUNG] =
     {
         .nickname = _("MARC"),
         .species = SPECIES_LICKITUNG,
@@ -1164,7 +1164,7 @@ static const struct InGameTrade sIngameTrades[] =
         .requestedSpecies = SPECIES_SLOWBRO
 #endif
     },
-    [INGAME_TRADE_ELECTRODE] = 
+    [INGAME_TRADE_ELECTRODE] =
     {
         .nickname = _("ESPHERE"),
         .species = SPECIES_ELECTRODE,
@@ -1180,7 +1180,7 @@ static const struct InGameTrade sIngameTrades[] =
         .sheen = 10,
         .requestedSpecies = SPECIES_RAICHU
     },
-    [INGAME_TRADE_TANGELA] = 
+    [INGAME_TRADE_TANGELA] =
     {
         .nickname = _("TANGENY"),
         .species = SPECIES_TANGELA,
@@ -1196,7 +1196,7 @@ static const struct InGameTrade sIngameTrades[] =
         .sheen = 10,
         .requestedSpecies = SPECIES_VENONAT
     },
-    [INGAME_TRADE_SEEL] = 
+    [INGAME_TRADE_SEEL] =
     {
         .nickname = _("SEELOR"),
         .species = SPECIES_SEEL,

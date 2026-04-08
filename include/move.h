@@ -158,6 +158,9 @@ struct MoveInfo
     bool32 danceMove:1;
     bool32 windMove:1;
     bool32 slicingMove:1;
+    bool32 kickingMove:1;
+    bool32 beamMove:1;
+    // end of word
     bool32 healingMove:1;
     bool32 minimizeDoubleDamage:1;
     bool32 ignoresTargetAbility:1;
@@ -178,8 +181,7 @@ struct MoveInfo
     bool32 noAffectOnSameTypeTarget:1; // Fails if target is of same type as move
     // end of word
     bool32 accDecreaseIfUserNotSameType:1; // Accuracy is increased by 10% if user is of same type as move
-    bool32 twoTurn:1;
-    bool32 padding1:30;
+    bool32 padding1:28;
     // end of word
 
     // Ban flags
@@ -327,6 +329,11 @@ static inline u32 GetMovePP(enum Move moveId)
     return gMovesInfo[SanitizeMoveId(moveId)].pp;
 }
 
+static inline u32 CalculateMaxPP(enum Move move)
+{
+    return GetMovePP(move) * 16 / 10;
+}
+
 static inline enum ZEffect GetMoveZEffect(enum Move moveId)
 {
     moveId = SanitizeMoveId(moveId);
@@ -444,6 +451,16 @@ static inline bool32 IsWindMove(enum Move moveId)
 static inline bool32 IsSlicingMove(enum Move moveId)
 {
     return gMovesInfo[SanitizeMoveId(moveId)].slicingMove;
+}
+
+static inline bool32 IsKickingMove(enum Move moveId)
+{
+    return gMovesInfo[SanitizeMoveId(moveId)].kickingMove;
+}
+
+static inline bool32 IsBeamMove(enum Move moveId)
+{
+    return gMovesInfo[SanitizeMoveId(moveId)].beamMove;
 }
 
 static inline bool32 IsHealingMove(enum Move moveId)

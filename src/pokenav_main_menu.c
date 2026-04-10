@@ -88,6 +88,7 @@ static const struct WindowTemplate sHelpBarWindowTemplate[] =
 static const u8 *const sHelpBarTexts[HELPBAR_COUNT] =
 {
     [HELPBAR_NONE]                  = COMPOUND_STRING("{CLEAR 0x80}"),
+<<<<<<< HEAD
     [HELPBAR_MAP_ZOOMED_OUT]        = COMPOUND_STRING("{A_BUTTON}[Zoom] {B_BUTTON}[Cancel]"),
     [HELPBAR_MAP_ZOOMED_IN]         = COMPOUND_STRING("{A_BUTTON}[Full] {B_BUTTON}[Cancel]"),
     [HELPBAR_MAP_ZOOMED_OUT_CANFLY] = COMPOUND_STRING("{A_BUTTON}[Zoom] {B_BUTTON}[Cancel] {R_BUTTON}[Fly]"),
@@ -101,6 +102,23 @@ static const u8 *const sHelpBarTexts[HELPBAR_COUNT] =
     [HELPBAR_RIBBONS_MON_LIST]      = COMPOUND_STRING("{A_BUTTON}[Ribbons] {B_BUTTON}[Cancel]"),
     [HELPBAR_RIBBONS_LIST]          = COMPOUND_STRING("{A_BUTTON}[Check] {B_BUTTON}[Cancel]"),
     [HELPBAR_RIBBONS_CHECK]         = COMPOUND_STRING("{B_BUTTON}[Cancel]"),
+=======
+    [HELPBAR_MAP_ZOOMED_OUT]        = COMPOUND_STRING("{A_BUTTON}[Zoom] {B_BUTTON}[Cancel]"),
+    [HELPBAR_MAP_ZOOMED_IN]         = COMPOUND_STRING("{A_BUTTON}[Full] {B_BUTTON}[Cancel]"),
+    [HELPBAR_MAP_ZOOMED_OUT_DEXNAV] = COMPOUND_STRING("{A_BUTTON}[Zoom] {B_BUTTON}[Cancel] {L_BUTTON}[Wild]"),
+    [HELPBAR_MAP_ZOOMED_IN_DEXNAV]  = COMPOUND_STRING("{A_BUTTON}[Full] {B_BUTTON}[Cancel] {L_BUTTON}[Wild]"),
+    [HELPBAR_MAP_ZOOMED_OUT_CANFLY] = COMPOUND_STRING("{A_BUTTON}[Zoom] {B_BUTTON}[Cancel] {R_BUTTON}[Fly]"),
+    [HELPBAR_MAP_ZOOMED_IN_CANFLY]  = COMPOUND_STRING("{A_BUTTON}[Full] {B_BUTTON}[Cancel] {R_BUTTON}[Fly]"),
+    [HELPBAR_CONDITION_MON_LIST]    = COMPOUND_STRING("{A_BUTTON}[Condition] {B_BUTTON}[Cancel]"),
+    [HELPBAR_CONDITION_MON_STATUS]  = COMPOUND_STRING("{A_BUTTON}[Markings] {B_BUTTON}[Cancel]"),
+    [HELPBAR_CONDITION_MARKINGS]    = COMPOUND_STRING("{A_BUTTON}[Select Mark] {B_BUTTON}[Cancel]"),
+    [HELPBAR_MC_TRAINER_LIST]       = COMPOUND_STRING("{A_BUTTON}[Menu] {B_BUTTON}[Cancel]"),
+    [HELPBAR_MC_CALL_MENU]          = COMPOUND_STRING("{A_BUTTON}OK {B_BUTTON}[Cancel]"),
+    [HELPBAR_MC_CHECK_PAGE]         = COMPOUND_STRING("{B_BUTTON}[Cancel]"),
+    [HELPBAR_RIBBONS_MON_LIST]      = COMPOUND_STRING("{A_BUTTON}[Ribbons] {B_BUTTON}[Cancel]"),
+    [HELPBAR_RIBBONS_LIST]          = COMPOUND_STRING("{A_BUTTON}[Check] {B_BUTTON}[Cancel]"),
+    [HELPBAR_RIBBONS_CHECK]         = COMPOUND_STRING("{B_BUTTON}[Cancel]"),
+>>>>>>> bbb2ad91e8 (Updated PokeNav)
 };
 
 static const u8 sHelpBarTextColors[3] =

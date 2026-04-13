@@ -2563,4 +2563,11 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .description = COMPOUND_STRING("Raises Sp. Atk on entry."),
         .aiRating = 3,
     },
+
+    [ABILITY_PUMMEL] =
+    {
+        .name = _("Pummel"),
+        .description = COMPOUND_STRING("Ups Fighting moves in a pinch."),
+        .aiRating = 5,
+    },
 };

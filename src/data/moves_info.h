@@ -147,13 +147,13 @@ const u8 gNotDoneYetDescription[] = _(
     BASIC_TWO_TURN_ATTACK_INFO,             \
     .argument.twoTurnAttack = { .stringId = StringId __VA_OPT__(, .weather = __VA_ARGS__) }
 
-#define SEMI_INVULNERABLE_INFO(StringId, State)                          \
-    BASIC_TWO_TURN_ATTACK_INFO,                                          \
-    .target = TARGET_SELECTED,                                           \
-    .category = DAMAGE_CATEGORY_PHYSICAL,                                \
-    .makesContact = TRUE,                                                \
-    .assistBanned = B_UPDATED_MOVE_FLAGS >= GEN_6,                       \
-    .argument.twoTurnAttack = { .stringId = StringId, .state = Status }, \
+#define SEMI_INVULNERABLE_INFO(StringId, State)                         \
+    BASIC_TWO_TURN_ATTACK_INFO,                                         \
+    .target = TARGET_SELECTED,                                          \
+    .category = DAMAGE_CATEGORY_PHYSICAL,                               \
+    .makesContact = TRUE,                                               \
+    .assistBanned = B_UPDATED_MOVE_FLAGS >= GEN_6,                      \
+    .argument.twoTurnAttack = { .stringId = StringId, .state = State }, \
     .validApprenticeMove = TRUE
 
 #define INCREASED_CRITICAL B_UPDATED_MOVE_DATA >= GEN_3 ? 1 : 2

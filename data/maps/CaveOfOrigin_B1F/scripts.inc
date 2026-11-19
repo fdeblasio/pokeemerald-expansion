@@ -65,7 +65,7 @@ CaveOfOrigin_B1F_Text_WallaceStory:
 	.string "My name is Frank.\p"
 	.string "I was once the Gym Leader of\n"
 	.string "Sootopolis, but something came up.\p"
-	.string "So now, I've entrusted my friend Juan\n"
+	.string "So now, I've entrusted my friend Pat\n"
 	.string "with the Gym's operation.\p"
 	.string "… … … … … …\n"
 	.string "… … … … … …\p"

@@ -2969,8 +2969,7 @@
     - HP: 73->75
     - Atk: 115->125
     - Spe: 90->100
-    - Abilities: Immunity/Toxic Boost->Poison Heal/Sharpness/Guts
-    - Egg Groups: Field->Field/Human-Like
+    - Abilities: Immunity->Poison Heal/Sharpness
     - Learns Cut and Body Slam by level up
 
 - Seviper:

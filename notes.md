@@ -59,6 +59,7 @@ upcoming
         - Malamar gets Zen Headbutt
         - Staraptor gets Brick Break
         - Clefable gets Air Slash
+        - Grapploct gets Storm Throw and Circle Throw
     - Some moveset notes will have to be edited once a Winds and Waves confirms how they learn the move:
         - Pinsir gets Aerial Ace and Lunge
         - Talonflame gets Blaze Kick
@@ -69,6 +70,8 @@ upcoming
             - Barbaracle gets Waterfall and Close Combat
             - Wigglytuff gets Moonblast
             - Grapploct gets Mach Punch
+            - Virizion (not yet updated) gets Horn Leech
+            - Zangoose gets Fake Out
         - Non-STAB:
             - Falinks gets Seed Bomb
             - Eelektross gets Waterfall

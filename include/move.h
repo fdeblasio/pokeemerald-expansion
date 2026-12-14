@@ -181,6 +181,7 @@ struct MoveInfo
     bool32 noAffectOnSameTypeTarget:1; // Fails if target is of same type as move
     // end of word
     bool32 accDecreaseIfUserNotSameType:1; // Accuracy is increased by 10% if user is of same type as move
+    bool32 twoTurn:1;
     bool32 padding1:28;
     // end of word
 

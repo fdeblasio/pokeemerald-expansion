@@ -5226,9 +5226,6 @@
 - Tatsugiri:
     - Learns Twister, Dragon Breath, and Surf by level up
 
-- Mega Tatsugiri:
-    - Ability: Storm Drain until its official one is revealed
-
 - Iron Bundle:
     - Learns Bubble, Icy Wind, Chilling Water, Aurora Beam, Bubble Beam, Water Pulse, and Surf by level up
 

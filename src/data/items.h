@@ -4170,8 +4170,8 @@ const struct ItemInfo gItemsInfo[] =
     .price = 5000,                                \
     .holdEffect = HOLD_EFFECT_MEGA_STONE,         \
     .description = COMPOUND_STRING(               \
-        "This stone enables\n["                   \
-        Species"] to [Mega]\n"                    \
+        "This stone enables\n"                    \
+        Species" to [Mega]\n"                     \
         "[Evolve] in battle."),                   \
     .pocket = POCKET_ITEMS,                       \
     .sortType = ITEM_TYPE_MEGA_STONE,             \
@@ -4837,7 +4837,7 @@ const struct ItemInfo gItemsInfo[] =
     .price = GEM_PRICE,                           \
     .description = COMPOUND_STRING(               \
         "Boosts the power\n"                      \
-        "of [" #Type "]-\n"                       \
+        "of " #Type "-\n"                         \
         "type moves once."),                      \
     .holdEffect = HOLD_EFFECT_GEMS,               \
     .holdEffectParam = GEM_BOOST_PARAM,           \

@@ -314,13 +314,8 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_BLAZE, ABILITY_NONE, ABILITY_SPEED_BOOST },
-<<<<<<< HEAD
-        .bodyColor = BODY_COLOR_RED,
-        .speciesName = _("[Torchic]"),
-=======
         .bodyColor = BODY_COLOR_ORANGE,
-        .speciesName = _("Torchic"),
->>>>>>> 30dd9e0539 (Updated Pokemon)
+        .speciesName = _("[Torchic]"),
         .cryId = CRY_TORCHIC,
         .natDexNum = NATIONAL_DEX_TORCHIC,
         .categoryName = _("[Chick]"),
@@ -5837,15 +5832,9 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_ERRATIC,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG, EGG_GROUP_HUMAN_LIKE),
-<<<<<<< HEAD
-        .abilities = { ABILITY_ILLUMINATE, ABILITY_SWARM, ABILITY_PRANKSTER },
-        .bodyColor = BODY_COLOR_GRAY,
-        .speciesName = _("[Volbeat]"),
-=======
         .abilities = { ABILITY_TINTED_LENS, ABILITY_SWARM, ABILITY_PRANKSTER },
         .bodyColor = BODY_COLOR_RED,
-        .speciesName = _("Volbeat"),
->>>>>>> 30dd9e0539 (Updated Pokemon)
+        .speciesName = _("[Volbeat]"),
         .cryId = CRY_VOLBEAT,
         .natDexNum = NATIONAL_DEX_VOLBEAT,
         .categoryName = _("[Firefly]"),

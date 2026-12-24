@@ -6811,7 +6811,6 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .battleAnimScript = gBattleAnimMove_SunnyDay,
     },
 
-    //TODO
     [MOVE_CRUNCH] =
     {
         .name = COMPOUND_STRING("[Crunch]"),
